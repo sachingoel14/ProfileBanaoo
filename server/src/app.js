@@ -21,7 +21,10 @@ app.use(helmet());
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin)) {
+      const isVercelPreview =
+        origin && /^https:\/\/profile-banaoo(?:-git-[a-z0-9-]+)?\.vercel\.app$/.test(origin);
+
+      if (!origin || allowedOrigins.includes(origin) || isVercelPreview) {
         callback(null, true);
       } else {
         callback(new Error(`CORS blocked origin: ${origin}`));
