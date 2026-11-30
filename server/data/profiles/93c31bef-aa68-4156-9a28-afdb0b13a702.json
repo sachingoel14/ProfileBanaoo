@@ -1,0 +1,171 @@
+{
+  "id": "93c31bef-aa68-4156-9a28-afdb0b13a702",
+  "createdAt": "2026-11-29T08:06:31.686Z",
+  "resume": {
+    "originalName": "Poleboina_Devisri_Resume.pdf",
+    "size": 121405,
+    "mimeType": "application/pdf",
+    "pageCount": 1
+  },
+  "profile": {
+    "profile": {
+      "name": "POLEBOINA DEVISRI",
+      "headline": "Electronics and Communication Engineering Graduate",
+      "summary": "Electronics and Communication Engineering graduate with hands-on experience in embedded systems, IoT applications, and sensor-based automation. Skilled in Python, Embedded C, ESP8266, ESP32, Arduino, and sensor interfacing. Gained practical industry exposure to instrumentation, control systems, troubleshooting, and preventive maintenance through an internship at ITC PSPD. Interested in drone technology, robotics, electronics integration, and hardware testing.",
+      "location": null,
+      "email": "devisripoleboina@gmail.com",
+      "phone": "+91 6301604058",
+      "website": null,
+      "socialLinks": []
+    },
+    "skills": {
+      "programmingLanguages": [
+        "Python",
+        "Embedded C"
+      ],
+      "frameworks": [],
+      "libraries": [
+        "NumPy",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "backend": [],
+      "frontend": [],
+      "databases": [],
+      "tools": [
+        "Arduino IDE",
+        "MATLAB",
+        "Twilio API"
+      ],
+      "other": [
+        "ESP8266",
+        "ESP32",
+        "Arduino",
+        "Microcontrollers",
+        "Sensor Interfacing",
+        "Digital Electronics",
+        "Analog Electronics",
+        "Sensors & Transducers",
+        "Actuators",
+        "Embedded Control Systems",
+        "Hardware Integration",
+        "Industrial Automation",
+        "Signal Processing",
+        "Machine Learning",
+        "Feature Extraction",
+        "IoT",
+        "Wi-Fi",
+        "TCP/IP",
+        "Ethernet",
+        "PLC",
+        "DCS",
+        "Control Systems",
+        "Troubleshooting"
+      ]
+    },
+    "experience": [
+      {
+        "company": "Simulation and Maintenance department",
+        "role": "Industrial Training – Embedded Systems & Home Automation",
+        "employmentType": "Internship",
+        "location": null,
+        "startDate": "Jun 2022",
+        "endDate": "Nov 2022",
+        "currentlyWorking": false,
+        "description": "Worked in the Simulation and Maintenance department on real-time embedded modules. Gained exposure to industrial project workflows, documentation, and testing practices.",
+        "achievements": [],
+        "technologies": []
+      },
+      {
+        "company": "ITC Limited, PSPD, Bhadrachalam",
+        "role": "Instrumentation Engineering Intern",
+        "employmentType": "Internship",
+        "location": null,
+        "startDate": "Mar 2026",
+        "endDate": "Jul 2026",
+        "currentlyWorking": false,
+        "description": "Studied the Coater section controls, DCS, I/O logics, and operational interlocks. Assisted instrumentation engineers in field inspections, troubleshooting, and preventive maintenance activities.",
+        "achievements": [],
+        "technologies": [
+          "DCS"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Home Automation Using Embedded Systems",
+        "description": "Developed a home automation system using Embedded C and microcontrollers to automate household electrical appliances.",
+        "technologies": [
+          "Embedded C",
+          "Microcontrollers"
+        ],
+        "liveUrl": null,
+        "sourceUrl": null,
+        "highlights": [
+          "Integrated sensors and actuators for automated control of connected appliances.",
+          "Implemented real-time functionality and performed basic system simulation and testing."
+        ]
+      },
+      {
+        "name": "Real-Time SMS Alert System using ESP8266 & Cloud",
+        "description": "Developed a real-time temperature and humidity monitoring system using ESP8266, DHT11 sensor, and Embedded C.",
+        "technologies": [
+          "ESP8266",
+          "DHT11",
+          "Embedded C",
+          "Twilio Cloud API"
+        ],
+        "liveUrl": null,
+        "sourceUrl": null,
+        "highlights": [
+          "Integrated Wi-Fi connectivity and Twilio Cloud API to send automated SMS alerts based on sensor readings.",
+          "Achieved less than 2-second alert latency during testing."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Gokaraju Rangaraju Institute of Engineering and Technology",
+        "degree": "B.Tech",
+        "fieldOfStudy": "Electronics and Communication Engineering",
+        "startDate": "2023",
+        "endDate": "2026",
+        "grade": "8.4",
+        "description": null
+      },
+      {
+        "institution": "Jawaharlal Nehru Government Polytechnic, Ramanthapur",
+        "degree": "Diploma",
+        "fieldOfStudy": null,
+        "startDate": "2020",
+        "endDate": "2023",
+        "grade": "9.87",
+        "description": null
+      },
+      {
+        "institution": "Bhashyam High School",
+        "degree": "SSC",
+        "fieldOfStudy": null,
+        "startDate": "2019",
+        "endDate": "2020",
+        "grade": "10.0",
+        "description": null
+      }
+    ],
+    "certifications": [
+      {
+        "name": "The Joy of Computing Using Python",
+        "issuer": "NPTEL (IIT Madras)",
+        "issueDate": "Jul 2024",
+        "credentialUrl": null
+      },
+      {
+        "name": "Embedded System Developer",
+        "issuer": "AICTE Virtual Internship",
+        "issueDate": "Oct 2024",
+        "credentialUrl": null
+      }
+    ],
+    "achievements": []
+  }
+}

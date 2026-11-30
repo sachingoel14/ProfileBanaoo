@@ -1,0 +1,257 @@
+{
+  "id": "41c636ea-df9e-45d2-908c-0567c57123ee",
+  "createdAt": "2026-11-29T08:16:31.082Z",
+  "resume": {
+    "originalName": "Sachin_Goyal_Resume.pdf",
+    "size": 40540,
+    "mimeType": "application/pdf",
+    "pageCount": 1
+  },
+  "profile": {
+    "profile": {
+      "name": "Sachin Goyal",
+      "headline": "Software Developer",
+      "summary": "B.Tech Computer Science Engineering graduate with hands-on experience developing cross-platform applications in C++, JavaScript, Node.js, and Erlang. Strong foundation in DSA and CS fundamentals. Experienced in full-stack development, from cross-platform client development (Android, iOS) to Erlang/OTP backends, building state-synchronized apps for a large, active user base.",
+      "location": "Dadri, Uttar Pradesh, India",
+      "email": "sachingoel746@gmail.com",
+      "phone": "+91-8447634311",
+      "website": null,
+      "socialLinks": []
+    },
+    "skills": {
+      "programmingLanguages": [
+        "C",
+        "C++",
+        "JavaScript",
+        "Python",
+        "Erlang"
+      ],
+      "frameworks": [
+        "Node.js",
+        "Express",
+        "React.js",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Cocos2d-x",
+        "Cocos Creator",
+        "Unity",
+        "Streamlit"
+      ],
+      "libraries": [
+        "Mongoose",
+        "OpenCV"
+      ],
+      "backend": [
+        "Node.js",
+        "Express",
+        "REST API"
+      ],
+      "frontend": [
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Tailwind CSS",
+        "WordPress"
+      ],
+      "databases": [
+        "MongoDB",
+        "MySQL"
+      ],
+      "tools": [
+        "Git",
+        "JIRA",
+        "Jenkins",
+        "JSON",
+        "Android NDK/SDK",
+        "Java",
+        "XML"
+      ],
+      "other": [
+        "DSA",
+        "OOP",
+        "DBMS",
+        "Operating Systems",
+        "Networking",
+        "CNN",
+        "Image Processing",
+        "WordPress"
+      ]
+    },
+    "experience": [
+      {
+        "company": "Octro Inc.",
+        "role": "Software Engineer, Client & Backend Development",
+        "employmentType": null,
+        "location": "Noida",
+        "startDate": "Jan 2025",
+        "endDate": null,
+        "currentlyWorking": true,
+        "description": "Developed and maintained cross-platform multiplayer applications and real-time client-server communication stacks.",
+        "achievements": [
+          "Developed and maintained cross-platform multiplayer applications in C++, JavaScript, Cocos2d-x, Cocos Creator, Android NDK/SDK, Java, and XML.",
+          "Built real-time client-server communication stack in Erlang/OTP, with event-driven messaging and state synchronization.",
+          "Optimized apps for Android and iOS performance using multithreading, memory optimization, profiling, and debugging.",
+          "Integrated third-party SDKs, resolved production issues, and automated Android builds with Jenkins.",
+          "Collaborated in Agile teams using Git and JIRA for code reviews and sprint planning.",
+          "Contributed to shipped features in Indian Rummy, Tambola (Housie), Poker, and internal tooling for production apps with a large, active user base."
+        ],
+        "technologies": [
+          "C++",
+          "JavaScript",
+          "Cocos2d-x",
+          "Cocos Creator",
+          "Android NDK/SDK",
+          "Java",
+          "XML",
+          "Erlang",
+          "Jenkins",
+          "Git",
+          "JIRA"
+        ]
+      },
+      {
+        "company": "CRIS, Centre for Railway Information Systems",
+        "role": "Frontend Developer & Data Analyst Intern",
+        "employmentType": "Internship",
+        "location": "New Delhi",
+        "startDate": "May 2024",
+        "endDate": "Jun 2024",
+        "currentlyWorking": false,
+        "description": "Built responsive web interfaces and analyzed railway operational data.",
+        "achievements": [
+          "Built responsive web interfaces using HTML, CSS, JavaScript, and React for enterprise applications.",
+          "Designed and developed reusable UI components, improving usability and responsiveness of web pages.",
+          "Analyzed railway operational data using SQL for extraction, validation, and reporting.",
+          "Worked with relational databases to extract, update, and maintain data per business requirements."
+        ],
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "SQL"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "TubeSync Backend",
+        "description": "Complete YouTube-like backend, featuring modular routers, controllers, and Mongoose models for users, videos, comments, likes, and subscriptions, along with JWT authentication, video/thumbnail uploads, and MongoDB aggregation pipelines for stats/watch history.",
+        "technologies": [
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "liveUrl": null,
+        "sourceUrl": null,
+        "highlights": [
+          "Implemented modular routers, controllers, and Mongoose models for users, videos, comments, likes, and subscriptions.",
+          "Added JWT authentication, video/thumbnail uploads, and MongoDB aggregation pipelines."
+        ]
+      },
+      {
+        "name": "Lane Detection",
+        "description": "CNN-based real-time lane detection system for traffic safety, identifying lane boundaries from video streams.",
+        "technologies": [
+          "Python",
+          "CNN",
+          "Streamlit"
+        ],
+        "liveUrl": null,
+        "sourceUrl": null,
+        "highlights": [
+          "Developed real-time lane detection system for traffic safety using CNN."
+        ]
+      },
+      {
+        "name": "Tambola / Housie",
+        "description": "Multiplayer number-calling game with auto-daub functionality and winning-pattern detection, integrated with prize distribution logic via Erlang backend.",
+        "technologies": [
+          "Cocos2d-x",
+          "Erlang"
+        ],
+        "liveUrl": null,
+        "sourceUrl": null,
+        "highlights": [
+          "Built multiplayer number-calling game with auto-daub functionality and winning-pattern detection.",
+          "Integrated prize distribution logic via Erlang backend."
+        ]
+      },
+      {
+        "name": "PharmaAssist",
+        "description": "Medicine-info chatbot with an interactive UI, providing drug information and usage advice.",
+        "technologies": [
+          "React.js",
+          "Node.js",
+          "MongoDB"
+        ],
+        "liveUrl": null,
+        "sourceUrl": null,
+        "highlights": [
+          "Developed medicine-info chatbot with an interactive UI."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "ABES Engineering College, Ghaziabad (AKTU)",
+        "degree": "B.Tech",
+        "fieldOfStudy": "Computer Science & Engineering",
+        "startDate": "2021",
+        "endDate": "2025",
+        "grade": "CGPA 8.5",
+        "description": null
+      },
+      {
+        "institution": "DSR Modern School, Dadri",
+        "degree": "Intermediate (Science)",
+        "fieldOfStudy": "Science",
+        "startDate": "2020",
+        "endDate": "2021",
+        "grade": "94%",
+        "description": "CBSE"
+      },
+      {
+        "institution": "DSR Modern School, Dadri",
+        "degree": "Matriculation (Science)",
+        "fieldOfStudy": "Science",
+        "startDate": "2018",
+        "endDate": "2019",
+        "grade": "95%",
+        "description": "CBSE"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": null,
+        "issueDate": null,
+        "credentialUrl": null
+      },
+      {
+        "name": "Cisco Certified Network Associate (CCNA)",
+        "issuer": "Cisco",
+        "issueDate": null,
+        "credentialUrl": null
+      }
+    ],
+    "achievements": [
+      {
+        "title": "350+ LeetCode DSA problems solved + 100+ GeeksforGeeks",
+        "description": "Solved over 350 LeetCode DSA problems and 100+ GeeksforGeeks problems.",
+        "date": null
+      },
+      {
+        "title": "5-Star HackerRank rating in Problem Solving",
+        "description": "Achieved a 5-Star HackerRank rating in Problem Solving.",
+        "date": null
+      },
+      {
+        "title": "400+ GitHub commits",
+        "description": "Completed 400+ GitHub commits across personal and professional projects.",
+        "date": null
+      }
+    ]
+  }
+}
